@@ -80,6 +80,6 @@
     "extends": "@ionic/eslint-config/recommended"
   },
   "publishConfig": {
-    "access": "public"
+    "access": "restricted"
   }
 }
